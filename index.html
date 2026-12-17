@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>navarasa-lattice-q16 • 9D Equilibrium Topology</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, sans-serif;
+      background: #020617; color: #F8FAFC;
+      display: flex; flex-direction: column; align-items: center; padding: 1.25rem;
+    }
+    header { max-width: 680px; width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+    h1 { font-size: 1.1rem; margin: 0; letter-spacing: 0.04em; color: #E2E8F0; }
+    button {
+      background: #1E293B; color: #F8FAFC; border: 1.5px solid #38BDF8;
+      border-radius: 6px; padding: 0.45rem 0.85rem; font-weight: 600; cursor: pointer;
+    }
+    button:focus-visible { outline: 3px solid #FACC15; outline-offset: 2px; }
+    main { max-width: 680px; width: 100%; display: grid; gap: 1rem; }
+    #canvas-wrap { display: flex; justify-content: center; border: 1px solid #1E293B; border-radius: 12px; overflow: hidden; background: #0F172A; }
+    #canvas-wrap svg { max-width: 100%; height: auto; display: block; }
+    .controls { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
+    .node-btn { border-color: #475569; font-size: 0.85rem; }
+    .node-btn[aria-pressed="true"] { border-color: #FFFFFF; background: #334155; }
+    #inspector {
+      background: #0F172A; border: 1px solid #334155; border-radius: 8px;
+      padding: 0.85rem 1rem; font-family: ui-monospace, monospace; font-size: 0.9rem; line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🪷 navarasa-lattice-q16 (FP_OPS = 0)</h1>
+    <button id="mute-btn" type="button" aria-pressed="true">Sound: Muted (≤ 680 Hz)</button>
+  </header>
+
+  <main>
+    <div id="canvas-wrap"></div>
+    <nav class="controls" id="shadow-controls" aria-label="Navarasa Lattice Axes"></nav>
+    <section id="inspector" aria-live="polite">
+      Select any axis (AXIS_0 – AXIS_8) to inspect Q16.16 coordinates and RationalPq tuning.
+    </section>
+  </main>
+
+  <script type="module">
+    import { computeLatticeCoordinates } from './src/mandala-core.js';
+    import { renderMandalaSVG } from './src/render-svg.js';
+    import { RationalAudioEngine } from './src/audio-pq.js';
+
+    const nodes = computeLatticeCoordinates(104);
+    const audio = new RationalAudioEngine();
+    const wrap = document.getElementById('canvas-wrap');
+    const nav = document.getElementById('shadow-controls');
+    const inspector = document.getElementById('inspector');
+    const muteBtn = document.getElementById('mute-btn');
+
+    wrap.innerHTML = renderMandalaSVG({ mode: 'diagram', size: 512 });
+
+    muteBtn.addEventListener('click', () => {
+      const isMuted = audio.toggleMute();
+      muteBtn.setAttribute('aria-pressed', String(isMuted));
+      muteBtn.textContent = isMuted ? 'Sound: Muted (≤ 680 Hz)' : 'Sound: Active (≤ 680 Hz)';
+    });
+
+    function selectNode(node) {
+      document.querySelectorAll('.node-btn').forEach((b) => {
+        b.setAttribute('aria-pressed', String(b.dataset.id === node.id));
+      });
+      const playedHz = audio.playRatio(node.ratio);
+      const hzNote = playedHz ? `${playedHz.toFixed(2)} Hz` : 'Muted';
+      inspector.textContent =
+        `[AXIS_${node.axis}] ${node.braille} ${node.label} — ${node.gloss} | ` +
+        `Q16.16: (${node.xQ16}, ${node.yQ16}) | Px: (${node.xPx}, ${node.yPx}) | ` +
+        `Ratio ${node.ratio[0]}:${node.ratio[1]} (${hzNote})`;
+    }
+
+    nodes.forEach((node) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'node-btn';
+      btn.dataset.id = node.id;
+      btn.setAttribute('aria-pressed', 'false');
+      btn.textContent = `${node.braille} AXIS_${node.axis}: ${node.label}`;
+      btn.addEventListener('click', () => selectNode(node));
+      nav.appendChild(btn);
+    });
+
+    selectNode(nodes[0]);
+  </script>
+</body>
+</html>
