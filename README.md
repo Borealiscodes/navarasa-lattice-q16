@@ -1,4 +1,4 @@
-# 🪷 navarasa-lattice-q16
+# 🪷 navarasa-lattice-q16 under construction 🏗 
 
 **Deterministic 9D Radial Mandala Topology & *Navarasa* Lattice in Zero-Float Q16.16 Math (`FP_OPS = 0`)**
 
