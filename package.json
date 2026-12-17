@@ -1,0 +1,11 @@
+{
+  "name": "navarasa-lattice-q16",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Deterministic 9D Radial Mandala Topology & Navarasa Lattice in zero-float Q16.16 math (FP_OPS = 0).",
+  "scripts": {
+    "test": "node --test",
+    "build:svg": "node tools/build-svgs.mjs"
+  },
+  "license": "MIT"
+}
