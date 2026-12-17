@@ -45,19 +45,20 @@ Together, the cascade $\Delta \to \Phi \to \Lambda \to \Omega$ models mental ste
 
 ## 3. Taxonomy of the Nine *Rasas* in the Lattice
 
-Together, the nine *Rasas* provide a non-judgmental emotional vocabulary spanning the full spectrum of human response—from heavy protective states (*Bhaya*, *Raudra*, *Bībhatsa*) to expansive and connective ones (*Karuṇā*, *Vīra*, *Hāsya*, *Adbhuta*, *Śṛṅgāra*):
+Together, the nine *Rasas* (नवरस) provide a non-judgmental emotional vocabulary spanning the full spectrum of human response—from heavy protective states (*Bhaya*, *Raudra*, *Bībhatsa*) to expansive and connective ones (*Karuṇā*, *Vīra*, *Hāsya*, *Adbhuta*, *Śṛṅgāra*):
 
-| Axis | *Rasa* (Sanskrit) | Core Meaning | Everyday Human Experience & Lattice Role |
+| Axis | *Rasa* (Sanskrit / Devanagari) | Core Meaning | Everyday Human Experience & Lattice Role |
 |---|---|---|---|
-| **`AXIS_0`** | **Śānta** | Peace / Equilibrium | Quiet stillness, clarity, and mental steadiness when agitation subsides (the unmoved `(0, 0)` origin). |
-| **`AXIS_1`** | **Śṛṅgāra** | Love / Aesthetic Grace | Warmth, affection, devotion, tenderness, and appreciation of beauty (`0°` North vector). |
-| **`AXIS_2`** | **Vīra** | Courage / Heroic Resolve | Moral backbone, determination, confidence, and steady energy to act ethically (`45°` North-East vector). |
-| **`AXIS_3`** | **Raudra** | Fury / Fierce Energy | Sharp anger, righteous indignation, heat, and the impulse to confront threat or injustice (`90°` East vector). |
-| **`AXIS_4`** | **Adbhuta** | Wonder / Awe | Curiosity, astonishment, and the sudden expansion of perspective when encountering the extraordinary (`135°` South-East vector). |
-| **`AXIS_5`** | **Bībhatsa** | Disgust / Aversion | Visceral recoil, discernment, and boundary-setting against what is harmful or toxic (`180°` South vector). |
-| **`AXIS_6`** | **Bhaya** | Fear / Vigilant Caution | Anxiety, vulnerability, and heightened alertness in the face of danger or uncertainty (`225°` South-West vector). |
-| **`AXIS_7`** | **Karuṇā** | Compassion / Sorrow | Grief, empathy, and deep tenderness toward suffering—both one's own and others' (`270°` West vector). |
-| **`AXIS_8`** | **Hāsya** | Joy / Levity | Humor, playfulness, laughter, and the capacity to spot absurdity without bitterness (`315°` North-West vector). |
+| **`AXIS_0`** | **Śānta** (शान्त) | Peace / Equilibrium | Quiet stillness, clarity, and mental steadiness when agitation subsides (the unmoved `(0, 0)` origin). |
+| **`AXIS_1`** | **Śṛṅgāra** (शृङ्गार) | Love / Aesthetic Grace | Warmth, affection, devotion, tenderness, and appreciation of beauty (`0°` North vector). |
+| **`AXIS_2`** | **Vīra** (वीर) | Courage / Heroic Resolve | Moral backbone, determination, confidence, and steady energy to act ethically (`45°` North-East vector). |
+| **`AXIS_3`** | **Raudra** (रौद्र) | Fury / Fierce Energy | Sharp anger, righteous indignation, heat, and the impulse to confront threat or injustice (`90°` East vector). |
+| **`AXIS_4`** | **Adbhuta** (अद्भुत) | Wonder / Awe | Curiosity, astonishment, and the sudden expansion of perspective when encountering the extraordinary (`135°` South-East vector). |
+| **`AXIS_5`** | **Bībhatsa** (बीभत्स) | Disgust / Aversion | Visceral recoil, discernment, and boundary-setting against what is harmful or toxic (`180°` South vector). |
+| **`AXIS_6`** | **Bhaya** (भय) | Fear / Vigilant Caution | Anxiety, vulnerability, and heightened alertness in the face of danger or uncertainty (`225°` South-West vector). |
+| **`AXIS_7`** | **Karuṇā** (करुणा) | Compassion / Sorrow | Grief, empathy, and deep tenderness toward suffering—both one's own and others' (`270°` West vector). |
+| **`AXIS_8`** | **Hāsya** (हास्य) | Joy / Levity | Humor, playfulness, laughter, and the capacity to spot absurdity without bitterness (`315°` North-West vector). |
+
 
 ---
 
