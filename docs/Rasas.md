@@ -17,14 +17,33 @@ At first glance, `navarasa-lattice-q16` appears to be a compact vector-graphics 
 
 In classical Indian aesthetic theory (*Nāṭyaśāstra*, articulated by Bharata Muni and later expanded by Abhinavagupta), human emotional life is analyzed through eight active aesthetic states (*Rasas*) alongside a ninth foundational state: ***Śānta***, the quiet steadiness of mind from which emotional responses emerge and to which they settle. Rather than treating emotions as personal baggage or mystical forces, *Rasa* theory treats them as universal human affective states—distinct "flavors" (*rasāsvāda*) of experience that can be observed with clear awareness without losing one's inner footing.
 
-Similarly, *Karma Yoga*—stripped of superstition and read as a practical discipline of mindful action—teaches full, skillful engagement with one's duties without being swept away by reactivity or obsession over outcomes. In `navarasa-lattice-q16`, this grounded contemplative discipline is expressed directly through transparent coordinate geometry:
+Similarly, *Karma Yoga* is a practical discipline of mindful action—teaches full, skillful engagement with one's duties without being swept away by reactivity or obsession over outcomes. In `navarasa-lattice-q16`, this grounded contemplative discipline is expressed directly through transparent coordinate geometry:
 
 * **Zero-Point Steadiness (`AXIS_0`):** *Śānta* sits strictly at `(xQ16 = 0, yQ16 = 0)`—the $\Omega$ Equilibrium Core. Mathematically, every outer petal vector radiates at an exact $45^\circ$ ($2\pi / 8$) interval around this unmoved reference point, offering a clear spatial metaphor for emotional regulation: experiencing grief (*Karuṇā*), anger (*Raudra*), or wonder (*Adbhuta*) without losing one's cognitive footing.
-* **Nested Boundary Regulation ($\Delta \to \Phi \to \Lambda$):** Surrounding the petals are three concentric rings representing **Perimeter Salience Guard ($\Delta$)**, **Phase Alignment ($\Phi$)**, and **Holonomy Regulation ($\Lambda$)**. These function as explicit engineering models for attention filtering—helping a user notice external triggers at the perimeter before they overwhelm internal focus.
 
 ---
 
-## 2. Taxonomy of the Nine *Rasas* in the Lattice
+## 2. Nested Boundary Regulation ($\Delta \to \Phi \to \Lambda \to \Omega$)
+
+Surrounding the eight radial *Rasa* petals are three concentric control rings—**Perimeter Salience Guard ($\Delta$)**, **Phase Alignment ($\Phi$)**, and **Holonomy Regulation ($\Lambda$)**—enclosing the central **Śānta ($\Omega$) Equilibrium Core**. In `navarasa-lattice-q16`, these rings are rendered at strictly increasing integer radii (`148 px`, `184 px`, and `220 px`) and serve as an explicit, three-stage engineering model for attention filtering and cognitive load management:
+
+1. **Perimeter Salience Guard ($\Delta$ • Outer Boundary, `r = 220 px`):**  
+   * **Engineering Role:** Acts as an initial edge-detection and shock-abatement filter against sudden environmental or digital interruptions.  
+   * **Cognitive & Contemplative Practice:** In everyday terms, $\Delta$ is the moment of noticing an incoming trigger—a jarring notification, sharp tone, or sudden spike of *Bhaya* (fear) or *Raudra* (anger)—at the outer edge of awareness rather than treating it as an immediate emergency. By catching salience at the perimeter, the user gains a deliberate pause before reacting.
+
+2. **Phase Alignment ($\Phi$ • Middle Boundary, `r = 184 px`):**  
+   * **Engineering Role:** Functions as a synchronization and pacing layer (rendered visually as a dashed waveform ring) that aligns incoming sensory or emotional signals with a steady, manageable rhythm.  
+   * **Cognitive & Contemplative Practice:** Once a stimulus crosses the outer perimeter, $\Phi$ prevents cognitive fragmentation—the scattered feeling of being pulled simultaneously in competing directions. Grounded in *Karma Yoga*'s emphasis on steady, unhurried execution, Phase Alignment pairs naturally with the repository's sub-680 Hz rational audio intervals (`1:1`, `3:2`), helping attention settle into a coherent cadence.
+
+3. **Holonomy Regulation ($\Lambda$ • Inner Boundary, `r = 148 px`):**  
+   * **Engineering Role:** In differential geometry, *holonomy* measures how much a vector twists or drifts when carried around a closed loop on a curved surface. Here, $\Lambda$ acts as an anti-drift stabilizer immediately surrounding the inner petals, ensuring that traversing intense emotional states does not leave residual distortion when returning to baseline.  
+   * **Cognitive & Contemplative Practice:** Practically, $\Lambda$ represents emotional recovery and non-attachment to outcomes—allowing a person to experience grief (*Karuṇā*), resolve (*Vīra*), or levity (*Hāsya*) fully, complete the loop, and return cleanly to the unmoved **Śānta ($\Omega$)** center without carrying lingering reactivity into the next task.
+
+Together, the cascade $\Delta \to \Phi \to \Lambda \to \Omega$ models mental steadiness not as emotional suppression, but as **layered signal conditioning**: external noise is noticed at $\Delta$, paced at $\Phi$, stabilized against drift at $\Lambda$, and integrated at $\Omega$.
+
+---
+
+## 3. Taxonomy of the Nine *Rasas* in the Lattice
 
 Together, the nine *Rasas* provide a non-judgmental emotional vocabulary spanning the full spectrum of human response—from heavy protective states (*Bhaya*, *Raudra*, *Bībhatsa*) to expansive and connective ones (*Karuṇā*, *Vīra*, *Hāsya*, *Adbhuta*, *Śṛṅgāra*):
 
@@ -42,7 +61,7 @@ Together, the nine *Rasas* provide a non-judgmental emotional vocabulary spannin
 
 ---
 
-## 3. Deterministic Craft and Integer Precision
+## 4. Deterministic Craft and Integer Precision
 
 Rather than relying on opaque floating-point approximations or heavy external frameworks, `navarasa-lattice-q16` is built on inspectable, bit-exact invariants:
 
@@ -51,7 +70,7 @@ Rather than relying on opaque floating-point approximations or heavy external fr
 
 ---
 
-## 4. Acoustic Restraint and Sensory Accessibility
+## 5. Acoustic Restraint and Sensory Accessibility
 
 Modern digital interfaces routinely agitate the nervous system with unprompted audio, harsh high-frequency harmonics, and inaccessible canvas graphics. Reversing the sensory chaos of noisy web applications, `navarasa-lattice-q16` treats nervous-system safety and perceptual clarity as primary engineering constraints:
 
@@ -60,6 +79,6 @@ Modern digital interfaces routinely agitate the nervous system with unprompted a
 
 ---
 
-## 5. Conclusion: Tools as Practical Anchors
+## 6. Conclusion: Tools as Practical Anchors
 
 In an era polarized between uncritical AI hype and blanket rejection of all computational tools, `navarasa-lattice-q16` occupies a clear, grounded middle path. It makes no mystical claims and requires no leap of faith; every angle, frequency ratio, and boundary rule is plain integer arithmetic open to inspection. By uniting deterministic math, classical Indian psychology of emotion, and accessible interface design, the repository serves as a quiet, practical anchor—proving that code can support human clarity and inner steadiness without ever pretending to replace human agency.
